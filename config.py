@@ -13,7 +13,7 @@ class Config:
     TWILIO_PHONE_NUMBER = config('TWILIO_PHONE_NUMBER', default='')
     
     # Default recipient phone number (for testing)
-    DEFAULT_RECIPIENT = config('DEFAULT_RECIPIENT', default='+917259202884')
+    DEFAULT_RECIPIENT = config('DEFAULT_RECIPIENT', default='+919876543210')
     
     # Reminder Schedule Configuration (days before event)
     REMINDER_INTERVALS = [7, 3, 1, 0]  # Days before event to send reminders
